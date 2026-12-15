@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>呦西，十八岁生日快乐</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{
+  width:100vw;height:100vh;
+  background:url("bg.jpg") no-repeat center / cover;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-family: "Microsoft YaHei",serif;
+  color:#fff;
+  overflow:hidden;
+}
+.box{
+  width:min(90%,700px);
+  background:rgba(0,0,0,0.3);
+  backdrop-filter: blur(8px);
+  border-radius:30px;
+  padding:50px 30px;
+  text-align:center;
+}
+.heart{
+  font-size:50px;
+  color:#ff96bb;
+  animation: beat 1s infinite;
+  margin-bottom:10px;
+}
+.top-info{
+  letter-spacing:4px;
+  font-size:14px;
+  opacity:0.7;
+  margin-bottom:14px;
+}
+h1{
+  font-size:48px;
+  color:#ffdd99;
+  margin-bottom:18px;
+}
+.sub{
+  font-size:19px;
+  opacity:0.85;
+  letter-spacing:2px;
+  margin-bottom:26px;
+}
+.p-line{
+  font-size:17px;
+  margin:8px 0;
+  opacity:0.9;
+}
+.last{
+  margin-top:26px;
+  color:#ffc9de;
+  font-size:18px;
+}
+@keyframes beat{
+  0%,100%{transform:scale(1)}
+  50%{transform:scale(1.1)}
+}
+</style>
+</head>
+<body>
+<div class="box">
+  <div class="heart">💗</div>
+  <div class="top-info">18 · HAPPY BIRTHDAY</div>
+  <h1>呦西，十八岁生日快乐</h1>
+  <div class="sub">岁岁欢喜 · 万事顺遂</div>
+  <div class="p-line">在浪漫的 18 岁</div>
+  <div class="p-line">请享受过程</div>
+  <div class="p-line">勇敢去做你认为对的事情</div>
+  <div class="p-line">永远对自己抱有期待</div>
+  <div class="p-line">祝热烈，祝自由</div>
+  <div class="p-line">祝你所有的眼泪，都献给幸福</div>
+  <div class="last">—— 当然，我们也会一直在你身边 ——</div>
+</div>
+
+<audio id="bgm" loop src="bgm.mp3">
+<script>
+const audio = document.getElementById('bgm');
+document.body.onclick = function(){
+  audio.play();
+}
+</script>
+</body>
+</html>
